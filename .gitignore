@@ -4,4 +4,9 @@ dist
 logs
 .env
 bun.lock
+package-lock.json
 .cursor
+*.db
+*.db-shm
+*.db-wal
+.sealnet/
