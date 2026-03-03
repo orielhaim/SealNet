@@ -5,3 +5,7 @@ logs
 .env
 bun.lock
 .cursor
+*.db
+*.db-shm
+*.db-wal
+.sealnet/
